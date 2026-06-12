@@ -1,0 +1,7 @@
+# Dependencias del backend (instalar con: py -m pip install -r requirements.txt)
+fastapi>=0.110          # framework web de la API
+uvicorn[standard]>=0.29 # servidor que corre la app FastAPI
+requests>=2.31          # llamadas HTTP a World Bank y NewsAPI
+yfinance>=0.2.40        # datos de mercado de Yahoo Finance
+anthropic>=0.69         # SDK oficial de Anthropic (Claude)
+python-dotenv>=1.0      # carga el archivo .env con las claves
